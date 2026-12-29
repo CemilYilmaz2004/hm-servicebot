@@ -5,6 +5,9 @@ Fragen zu Rückmeldung, Bachelorarbeit und Prüfungen aus einer Wissensbasis (RA
 und gibt Empfehlungen anhand eines Studierendenprofils. Entstanden im Modul
 Digitale Transformation an der Hochschule München.
 
+Zweierteam (SoSe 2026, Note 1,3); die technische Umsetzung stammt vollständig von
+mir.
+
 ![MIA empfiehlt passende Betreuungspersonen für das Demo-Profil](docs/screenshot.png)
 
 > Studienprojekt, kein offizielles Angebot der Hochschule München. Profil,

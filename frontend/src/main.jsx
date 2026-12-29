@@ -729,21 +729,8 @@ function App() {
     <main className="appShell">
       <aside className="leftRail">
         <div className="railBrand">
-          <div className="hmLogo" aria-label="Hochschule München">
-            <span className="hmLetters">HM</span>
-            <span className="hmSquare" />
-            <span className="hmText">
-              Hochschule
-              <br />
-              München
-              <br />
-              University of
-              <br />
-              Applied Sciences
-            </span>
-          </div>
+          <div className="wordmark">MIA</div>
           <div className="productTitle">
-            <p className="eyebrow">MIA</p>
             <h1>Studierendenservice</h1>
           </div>
         </div>
@@ -817,7 +804,7 @@ function App() {
             <div className="conversation" aria-live="polite">
               {messages.map((message, index) => (
                 <article className={`message ${message.role}`} key={`${message.role}-${index}`}>
-                  <div className="avatar">{message.role === "assistant" ? "HM" : "du"}</div>
+                  <div className="avatar">{message.role === "assistant" ? "MIA" : "du"}</div>
                   <div className="messageBubble">
                     <p>{message.text}</p>
                     {message.attachments?.length > 0 && (
@@ -865,7 +852,7 @@ function App() {
 
               {isAsking && (
                 <article className="message assistant">
-                  <div className="avatar">HM</div>
+                  <div className="avatar">MIA</div>
                   <p>Ich suche die passende Information...</p>
                 </article>
               )}

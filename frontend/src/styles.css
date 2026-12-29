@@ -72,32 +72,11 @@ button {
   border-bottom: 4px solid var(--hm-red);
 }
 
-.hmLogo {
-  display: grid;
-  grid-template-columns: auto 28px 1fr;
-  gap: 12px;
-  align-items: center;
-  color: #f45158;
-}
-
-.hmLetters {
-  font-size: 3.5rem;
+.wordmark {
+  color: var(--hm-red);
+  font-size: 3rem;
   font-weight: 800;
-  line-height: 0.82;
-  letter-spacing: 0;
-}
-
-.hmSquare {
-  width: 24px;
-  height: 24px;
-  background: #f45158;
-  transform: rotate(-15deg);
-}
-
-.hmText {
-  font-size: 1rem;
-  font-weight: 500;
-  line-height: 1.05;
+  line-height: 0.9;
 }
 
 .productTitle {
